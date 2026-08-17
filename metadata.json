@@ -1,0 +1,6 @@
+{
+  "name": "School Stationery Inventory & Distribution Hub",
+  "description": "Comprehensive school stationery inventory management system featuring stock tracking, department budget allowances, supplier purchase order generation, goods intake (GRN), and teacher requisition desks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
